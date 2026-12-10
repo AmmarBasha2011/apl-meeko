@@ -3,7 +3,7 @@
  "package": "meeko",
  "version": "1.0.0",
  "title": "مكتبة meeko للغة APL",
- "description": "مكتبة meeko للغة APL. كلمات عربية للغة APL تلف حزمة meeko.",
+ "description": "تحضير الجزيئات الصغيرة للإرساء الجزيئي بأسماء عربية: تحديد أنواع الذرّات وشحناتها.",
  "entry": "meeko_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
