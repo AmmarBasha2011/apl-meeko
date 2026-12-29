@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة meeko للغة APL
 
 مكتبة meeko للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `meeko`.
